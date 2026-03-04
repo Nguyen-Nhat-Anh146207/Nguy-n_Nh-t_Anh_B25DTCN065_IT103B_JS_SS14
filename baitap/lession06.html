@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Sản Phẩm</title>
+
+   
+</head>
+<body>
+
+<h2>Danh Sách Sản Phẩm</h2>
+
+<!-- Ô tìm kiếm -->
+<input type="text" id="search-input" placeholder="Tìm sản phẩm...">
+
+<!-- Nút sắp xếp -->
+<div class="sort-controls">
+    <button id="sort-asc">Sắp xếp theo giá tăng dần</button>
+    <button id="sort-desc">Sắp xếp theo giá giảm dần</button>
+</div>
+
+<!-- Danh sách sản phẩm -->
+<ul id="product-list">
+
+    <li class="product-item">
+        <span>
+            <strong>Bánh Chưng</strong> -
+            <span class="price">150,000 VND</span>
+        </span>
+
+        <div class="btn-group">
+            <button class="edit-price-btn">Sửa giá</button>
+            <button class="delete-btn">Xóa</button>
+        </div>
+    </li>
+
+    <li class="product-item">
+        <span>
+            <strong>Giò Lụa</strong> -
+            <span class="price">180,000 VND</span>
+        </span>
+
+        <div class="btn-group">
+            <button class="edit-price-btn">Sửa giá</button>
+            <button class="delete-btn">Xóa</button>
+        </div>
+    </li>
+
+</ul>
+
+<script src="./lession06.js"></script>
+
+</body>
+</html>
